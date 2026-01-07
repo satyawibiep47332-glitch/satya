@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRANSMISSION - RADIOHEAD</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Space+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --rh-black: #0a0a0a;
+            --rh-white: #f4f4f4;
+            --rh-blue: #a2d2ff;
+            --rh-gray: #1a1a1a;
+            --sidebar-width: 260px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--rh-black);
+            color: var(--rh-white);
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: var(--sidebar-width);
+            height: 100vh;
+            position: fixed;
+            left: 0; top: 0;
+            background: rgba(0, 0, 0, 0.95);
+            border-right: 1px solid rgba(255,255,255,0.05);
+            padding: 30px 20px;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sidebar-brand {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.4rem;
+            margin-bottom: 50px;
+            letter-spacing: -1px;
+        }
+
+        .nav-link-custom {
+            color: rgba(255,255,255,0.4) !important;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.9rem;
+            padding: 12px 0;
+            display: block;
+            text-decoration: none;
+            transition: 0.3s;
+            text-transform: lowercase;
+        }
+
+        .nav-link-custom:hover, .nav-link-custom.active {
+            color: var(--rh-blue) !important;
+            padding-left: 10px;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-left: var(--sidebar-width);
+            padding: 60px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .terminal-box {
+            background: #0f0f0f;
+            border: 1px solid #222;
+            padding: 40px;
+            max-width: 700px;
+            position: relative;
+        }
+
+        .terminal-box::before {
+            content: "ID: 251011700019_TRANS-LOG";
+            position: absolute; top: -12px; left: 20px;
+            background: var(--rh-black);
+            padding: 0 10px;
+            font-family: 'Space Mono';
+            font-size: 0.7rem;
+            color: #444;
+        }
+
+        .status-dot {
+            height: 8px; width: 8px;
+            background-color: var(--rh-blue);
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 10px;
+            box-shadow: 0 0 10px var(--rh-blue);
+        }
+
+        .form-label-custom {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.75rem;
+            color: var(--rh-blue);
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .input-custom {
+            background: transparent; border: none;
+            border-bottom: 1px solid #333;
+            color: var(--rh-white); width: 100%;
+            padding: 10px 0; margin-bottom: 30px;
+            outline: none; font-family: 'Space Mono', monospace;
+            transition: 0.3s;
+        }
+
+        .input-custom:focus { border-bottom: 1px solid var(--rh-blue); }
+
+        .btn-send {
+            background: transparent; border: 1px solid var(--rh-blue);
+            color: var(--rh-blue); padding: 10px 40px;
+            font-family: 'Space Mono', monospace;
+            text-transform: uppercase; transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .btn-send:hover {
+            background: var(--rh-blue); color: var(--rh-black);
+            box-shadow: 0 0 20px rgba(162, 210, 255, 0.4);
+        }
+
+        @media (max-width: 992px) {
+            .sidebar { width: 100%; height: auto; position: relative; flex-direction: row; }
+            .main-content { margin-left: 0; padding: 30px; }
+            .nav-link-custom { padding: 10px 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="sidebar-brand">RADIO_HEAD /</div>
+        <ul class="nav-sidebar p-0" style="list-style: none;">
+            <li><a href="index.html" class="nav-link-custom">home</a></li>
+            <li><a href="profile.html" class="nav-link-custom">profile</a></li>
+            <li><a href="album.html" class="nav-link-custom">album</a></li>
+            <li><a href="contact.html" class="nav-link-custom active">contact</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <div class="terminal-box">
+            <div class="mb-5">
+                <span class="status-dot"></span>
+                <span style="font-family: 'Space Mono'; font-size: 0.9rem;">SATYA_WIBIE_PURNOMO</span>
+                <h2 class="mt-3 fw-bold" style="letter-spacing: -1px;"></h2>
+            </div>
+
+            <form action="#">
+                <div>
+                    <label class="form-label-custom">(Identity)</label>
+                    <input type="text" class="input-custom" placeholder="Enter identification..." required>
+                </div>
+
+                <div>
+                    <label class="form-label-custom"> (Email)</label>
+                    <input type="email" class="input-custom" placeholder="user@network.domain" required>
+                </div>
+
+                <div>
+                    <label class="form-label-custom">(Message)</label>
+                    <textarea class="input-custom" rows="3" placeholder="Write your message here..."></textarea>
+                </div>
+
+                <div class="mt-4">
+                    <button type="submit" class="btn-send">Execute_Send</button>
+                </div>
+            </form>
+        </div>
+
+        <footer class="mt-5 text-start" style="opacity: 0.3; font-family: 'Space Mono'; font-size: 0.7rem;">
+            SATYA_WIBIE_PURNOMO: 2026 <br>
+            [ 251011700019 ]
+        </footer>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERSONNEL_FILE - RADIOHEAD</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Space+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --rh-black: #0a0a0a;
+            --rh-white: #f4f4f4;
+            --rh-blue: #a2d2ff;
+            --rh-gray: #1a1a1a;
+            --sidebar-width: 260px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--rh-black);
+            color: var(--rh-white);
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* Reusable Sidebar */
+        .sidebar {
+            width: var(--sidebar-width);
+            height: 100vh;
+            position: fixed;
+            left: 0;
+            top: 0;
+            background: rgba(0, 0, 0, 0.95);
+            border-right: 1px solid rgba(255,255,255,0.05);
+            padding: 30px 20px;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sidebar-brand {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.4rem;
+            margin-bottom: 50px;
+            letter-spacing: -1px;
+        }
+
+        .nav-link-custom {
+            color: rgba(255,255,255,0.4) !important;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.9rem;
+            padding: 12px 0;
+            display: block;
+            text-decoration: none;
+            transition: 0.3s;
+            text-transform: lowercase;
+        }
+
+        .nav-link-custom:hover, .nav-link-custom.active {
+            color: var(--rh-blue) !important;
+            padding-left: 10px;
+        }
+
+        /* Profile Content */
+        .main-content {
+            margin-left: var(--sidebar-width);
+            padding: 60px;
+            min-height: 100vh;
+        }
+
+        .profile-header {
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 40px;
+            margin-bottom: 50px;
+        }
+
+        .glitch-text {
+            font-family: 'Space Mono', monospace;
+            font-weight: 700;
+            font-size: 3rem;
+            letter-spacing: -3px;
+            text-transform: uppercase;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .info-box {
+            background: var(--rh-gray);
+            padding: 30px;
+            border-radius: 2px;
+            border-left: 4px solid var(--rh-blue);
+        }
+
+        .info-label {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.75rem;
+            color: var(--rh-blue);
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .stat-bar {
+            height: 4px;
+            background: rgba(255,255,255,0.1);
+            margin-top: 15px;
+            position: relative;
+        }
+
+        .stat-progress {
+            position: absolute;
+            height: 100%;
+            background: var(--rh-blue);
+            width: 0;
+            transition: width 1.5s cubic-bezier(0.1, 0, 0.2, 1);
+        }
+
+        .profile-img {
+            width: 100%;
+            max-width: 400px;
+            filter: grayscale(100%) brightness(0.8);
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: 0.5s;
+        }
+
+        .profile-img:hover {
+            filter: grayscale(0%) contrast(1.1);
+        }
+
+        @media (max-width: 992px) {
+            .sidebar { width: 100%; height: auto; position: relative; flex-direction: row; }
+            .main-content { margin-left: 0; padding: 30px; }
+            .nav-link-custom { padding: 10px 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="sidebar-brand">RADIO_HEAD /</div>
+        <ul class="nav-sidebar p-0">
+            <li><a href="index.html" class="nav-link-custom">home</a></li>
+            <li><a href="profile.html" class="nav-link-custom active">profile</a></li>
+            <li><a href="album.html" class="nav-link-custom">album</a></li>
+            <li><a href="contact.html" class="nav-link-custom">contact</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <div class="profile-header">
+            <span class="info-label">// Subject Identity</span>
+            <h1 class="glitch-text">SATYA_WIBIE_PURNOMO</h1>
+            <p style="color: #666; font-family: 'Space Mono';">Status: ACTIVE_MEMBER / NIM: 251011700019</p>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-4 mb-5">
+                <img src="cece.jpg" class="profile-img" alt="Profile Visual">
+                <div class="mt-4 p-3 border border-secondary">
+                    <span class="info-label">Current Quote</span>
+                    <p class="small italic">"A heart that's full up like a landfill, a job that slowly kills you, bruises that won't heal."</p>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="info-grid">
+                    <div class="info-box">
+                        <span class="info-label">System Role</span>
+                        <h5>System Information Student</h5>
+                        <p class="small text-secondary">Mempelajari arsitektur digital dan aliran data di Universitas Pamulang. Fokus pada pengembangan sistem yang efisien dan estetika minimalis.</p>
+                        
+                        <div class="mt-4">
+                            <span class="info-label">Skill: Web Development</span>
+                            <div class="stat-bar"><div class="stat-progress" style="width: 85%;"></div></div>
+                            
+                            <span class="info-label mt-3 d-block">Skill: UI/UX Design</span>
+                            <div class="stat-bar"><div class="stat-progress" style="width: 70%;"></div></div>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <span class="info-label">Musical Influence</span>
+                        <h5>Experimental Rock & Electronic</h5>
+                        <p class="small text-secondary">Terinspirasi dari struktur lagu non-linear dan tekstur suara analog. Mengagumi era 'Kid A' karena keberanian untuk merusak struktur demi keindahan baru.</p>
+                        
+                        <ul class="list-unstyled small mt-3" style="font-family: 'Space Mono';">
+                            <li>> Paranoid Android</li>
+                            <li>> Weird Fishes/Arpeggi</li>
+                            <li>> How to Disappear Completely</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mt-5 p-4" style="background: #0f0f0f; border: 1px solid #222;">
+                    <span class="info-label">Analysis Report</span>
+                    <p class="small m-0">Subjek menunjukkan ketertarikan tinggi pada integrasi teknologi dan seni visual. Memiliki kecenderungan untuk menciptakan antarmuka yang bersih (clean) namun memiliki kedalaman emosional.</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="mt-5 pt-5 text-center" style="opacity: 0.3; font-family: 'Space Mono'; font-size: 0.7rem;">
+            SATYA_WIBIE_PURNOMO: 01SIFP001 <br>
+            [ 251011700019 ]
+        </footer>
+    </div>
+
+    <script>
+        window.addEventListener('load', () => {
+            const bars = document.querySelectorAll('.stat-progress');
+            bars.forEach(bar => {
+                const width = bar.style.width;
+                bar.style.width = '0';
+                setTimeout(() => {
+                    bar.style.width = width;
+                }, 500);
+            });
+        });
+    </script>
+</body>
+</html>
